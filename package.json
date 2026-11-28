@@ -1,0 +1,12 @@
+{
+  "name": "fixvoice-dispatch-assistant",
+  "version": "1.0.0",
+  "description": "FixVoice - 100% Voice-First All-Work Dispatch Assistant with Exclusive Active-Job Locking, Day Extensions, and Escrow",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
