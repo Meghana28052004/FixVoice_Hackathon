@@ -1,0 +1,12 @@
+{
+  "name": "fixvoice-dispatch-assistant",
+  "version": "1.8.0",
+  "description": "FixVoice - Hands-Free Voice-Operated All-Work Dispatch Assistant with Instant Name-First Recognition, Auto-Booking, Arrival Time, Contact & Voice Payment Page",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
